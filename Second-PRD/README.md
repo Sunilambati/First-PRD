@@ -1,72 +1,71 @@
-# Requirement 14 — Course Selection Adviser
-Java Team Project — Second-PRD
+# Course Selection Adviser
 
-Course Selection Adviser is a Java console application that evaluates a student's learning profile, programming confidence, logical ability, daily study time, career goals, and preparation level to recommend an optimal learning path and daily study routine.
+## About the Project
 
----
+This project is a simple Java console application that helps a student choose a suitable learning path based on their interests and current skill level. The program checks different factors like programming confidence, logical thinking ability, study time, and preparation level before suggesting a course.
 
-## Project Objective
-Develop a Java program that inputs candidate readiness metrics and recommends an appropriate learning path using decision-making structures while preventing under-prepared candidates from enrolling in advanced tracks without foundation revision.
+The main purpose of this project is to understand how decision-making works in Java using different conditional statements.
 
 ---
 
-## Project Structure
-```text
-Second-PRD/
-│
-├── course/
-│   ├── requirement/
-│   │   └── requirement.md
-│   ├── src/
-│   │   └── Main.java
-│   ├── sol/
-│   │   └── Main.java
-│   └── design-output/
-│       ├── output-1.png
-│       └── output-2.png
-│
-└── README.md
+## What the Program Does
+
+- Stores student information using hard-coded values.
+- Identifies the student's area of interest.
+- Checks whether the student is ready to start learning.
+- Suggests a learning path based on the student's performance.
+- Recommends the amount of daily study time.
+- Tells whether the student should revise the basics.
+- Gives a final suggestion based on the overall evaluation.
+
+---
+
+## Interest Options
+
+The program supports the following career interests:
+
+1. Software Development
+2. Data and Analytics
+3. Testing
+4. Web Development
+
+---
+
+## Java Concepts Used
+
+This project helped me practice the following Java concepts:
+
+- Switch statement
+- If-Else statement
+- Nested If
+- Relational Operators
+- Logical Operators
+- Compound Conditions
+- Ternary Operator
+- While Loop
+
+---
+
+## How to Run
+
+1. Open the project in VS Code or any Java IDE.
+2. Compile the Java file.
+
+```bash
+javac Main.java
+```
+
+3. Run the program.
+
+```bash
+java Main
 ```
 
 ---
 
-## Hard-Coded Details & Variables
-- `studentName` (`String`): `"Naveen"`
-- `interestCategory` (`int`): `1` (Software Development)
-- `programmingConfidence` (`int`): `8` (out of 10)
-- `logicalAbility` (`int`): `8` (out of 10)
-- `dailyStudyTime` (`int`): `3` (Hours)
-- `careerGoal` (`String`): `"Backend Developer"`
-- `currentPrepLevel` (`String`): `"Intermediate"`
+## Sample Output
 
----
-
-## Interest Categories
-1. **Software Development** -> Baseline Path: `Programming Fundamentals and Java Development`
-2. **Data and Analytics** -> Baseline Path: `Python, SQL and Data Analysis`
-3. **Testing** -> Baseline Path: `Manual and Automated Software Testing`
-4. **Web Development** -> Baseline Path: `HTML, CSS, JavaScript and Web Frameworks`
-
----
-
-## Mandatory Java Concepts Implemented
-
-| Concept | Implementation in Code |
-| :--- | :--- |
-| **`switch`** | Evaluates `interestCategory` (1-4) to assign `selectedInterest` and `baseLearningPath`. |
-| **`if-else`** | Evaluates student readiness status based on score thresholds. |
-| **Nested conditions** | Ensures candidates with low confidence/logic scores are not assigned advanced paths. |
-| **Relational operators** | `>=` and `<` used in score comparisons (`programmingConfidence >= 7`). |
-| **Logical operators** | `&&` (AND) and `||` (OR) used in compound boolean expressions. |
-| **Compound conditions** | `programmingConfidence >= 7 && logicalAbility >= 7` |
-| **Ternary operator** | `foundationRevisionRequired ? "Yes" : "No"` |
-| **`while` loop** | Renders report headers cleanly. |
-
----
-
-## Sample Execution Output
-
-```text
+```
 COURSE SELECTION REPORT
 
 Student Name: Naveen
@@ -74,8 +73,12 @@ Selected Interest: Software Development
 Career Goal: Backend Developer
 
 Readiness Status: Ready to Begin
-Recommended Learning Path: Programming Fundamentals and Java Development
+
+Recommended Learning Path:
+Programming Fundamentals and Java Development
+
 Suggested Daily Study Time: 3 Hours
+
 Foundation Revision Required: No
 
 Final Recommendation:
@@ -84,22 +87,22 @@ Begin the learning path and practise consistently.
 
 ---
 
-## Test Result Matrix
+## What I Learned
 
-| Test ID | Interest Category | Confidence / Logic | Prep Level | Expected Result | Actual Result | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **TC-01** | 1 (Software Dev) | 8 / 8 | Intermediate | Ready to Begin, Foundation: No | Match | **Pass** |
-| **TC-02** | 2 (Data & Analytics)| 4 / 3 | Beginner | Needs Foundation Focus, Foundation: Yes | Match | **Pass** |
-| **TC-03** | 3 (Testing) | 6 / 6 | Intermediate | Moderate Readiness, Foundation: No | Match | **Pass** |
-| **TC-04** | 4 (Web Dev) | 9 / 9 | Advanced | Ready to Begin, Foundation: No | Match | **Pass** |
+By completing this project, I understood how to make decisions in Java using different conditional statements. I also learned how to combine multiple conditions to produce meaningful results and how to use loops and switch statements effectively in a real-world scenario.
 
 ---
 
-## Completion Checklist
-- [x] Directory structure matches specification exactly (`Second-PRD/course/{requirement, src, sol, design-output}`).
-- [x] README.md completed.
-- [x] requirement.md completed.
-- [x] Main.java in `src/` compiles and runs cleanly.
-- [x] Reference solution Main.java in `sol/` compiles and runs cleanly.
-- [x] All 8 mandatory Java concepts (`switch`, `if-else`, nested conditions, relational ops, logical ops, compound conditions, ternary, `while`) implemented.
-- [x] Output matches sample output exactly.
+## Future Scope
+
+- Accept user input using Scanner.
+- Add more career options.
+- Calculate readiness using marks or scores.
+- Save student details in a file.
+- Create a GUI version of the application.
+
+---
+
+## Author
+
+Sunil
