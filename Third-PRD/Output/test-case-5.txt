@@ -1,0 +1,46 @@
+==================================================
+                 CAMPUSTRACK
+==================================================
+        Simple Student Result Management System
+--------------------------------------------------
+Enter student ID: Enter student name: Enter age: Invalid age. Enter a value between 16 and 30.
+Enter age: 
+Select Course
+1. BCA
+2. B.Sc Computer Science
+3. B.E/B.Tech
+
+Enter course choice: Invalid course choice. Enter a value from 1 to 3.
+Enter course choice: Enter Java marks: Invalid marks. Enter a value between 0 and 100.
+Enter Java marks: Enter SQL marks: Enter Aptitude marks: Enter attendance percentage: Invalid attendance. Enter a value between 0 and 100.
+Enter attendance percentage: Enter fee paid: 
+==================================================
+              STUDENT SEMESTER REPORT
+==================================================
+Student ID          : STU105
+Student Name        : Sneha Verma
+Age                 : 20
+Course              : BCA
+
+--------------- ACADEMIC DETAILS -----------------
+Java Marks          : 75
+SQL Marks           : 80
+Aptitude Marks      : 85
+Total Marks         : 240/300
+Average             : 80.00
+Academic Result     : PASSED
+Grade               : A
+
+--------------- ATTENDANCE DETAILS ---------------
+Attendance          : 80.00%
+Attendance Status   : SUFFICIENT
+
+------------------ FEE DETAILS --------------------
+Semester Fee        : ?30000.00
+Fee Paid            : ?30000.00
+Fee Balance         : ?0.00
+Fee Status          : CLEARED
+
+---------------- FINAL STATUS ---------------------
+Semester Status     : SEMESTER CLEARED
+==================================================

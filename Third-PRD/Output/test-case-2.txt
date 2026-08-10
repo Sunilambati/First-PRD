@@ -1,0 +1,45 @@
+==================================================
+                 CAMPUSTRACK
+==================================================
+        Simple Student Result Management System
+--------------------------------------------------
+Enter student ID: Enter student name: Enter age: 
+Select Course
+1. BCA
+2. B.Sc Computer Science
+3. B.E/B.Tech
+
+Enter course choice: Enter Java marks: Enter SQL marks: Enter Aptitude marks: Enter attendance percentage: Enter fee paid: 
+==================================================
+              STUDENT SEMESTER REPORT
+==================================================
+Student ID          : STU102
+Student Name        : Rahul Sharma
+Age                 : 21
+Course              : B.E/B.Tech
+
+--------------- ACADEMIC DETAILS -----------------
+Java Marks          : 90
+SQL Marks           : 30
+Aptitude Marks      : 90
+Total Marks         : 210/300
+Average             : 70.00
+Academic Result     : FAILED
+Grade               : F
+
+--------------- ATTENDANCE DETAILS ---------------
+Attendance          : 85.00%
+Attendance Status   : SUFFICIENT
+
+------------------ FEE DETAILS --------------------
+Semester Fee        : ?50000.00
+Fee Paid            : ?50000.00
+Fee Balance         : ?0.00
+Fee Status          : CLEARED
+
+---------------- FINAL STATUS ---------------------
+Semester Status     : SEMESTER NOT CLEARED
+
+Reasons:
+- SQL marks are below 35.
+==================================================
